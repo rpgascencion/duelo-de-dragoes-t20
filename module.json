@@ -1,0 +1,114 @@
+{
+  "id": "duelo-de-dragoes-t20",
+  "title": "Revista Tormenta20: Duelo de Dragões (T20)",
+  "description": "Adaptação completa para Foundry VTT (v13 e v14) da campanha Duelo de Dragões (Revista Tormenta20 #01 a #20) para Tormenta20. Inclui todas as 20 Aventuras prontas para importação com 1 clique (Importar Aventura), todas as ameaças, NPCs, os 6 Dragões-Reis, Edauros, todos os 15 Perigos Complexos, tokens locais (.webp) com as molduras oficiais do Tormenta20 por tamanho, todos os itens, armas, artefatos, pratos culinários, venenos, melhorias, materiais especiais e poderes, além de mapas táticos (incluindo cenas com paredes e luzes), diários e handouts locais.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "rpgascencion",
+      "url": "https://github.com/rpgascencion",
+      "flags": {}
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "tormenta20",
+        "type": "system",
+        "compatibility": {
+          "minimum": "1.5.0",
+          "verified": "1.5.025"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "packs": [
+    {
+      "name": "duelo-de-dragoes-aventuras",
+      "label": "Duelo de Dragões — Aventuras (Importar)",
+      "path": "packs/aventuras",
+      "type": "Adventure",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "duelo-de-dragoes-ameacas",
+      "label": "Duelo de Dragões — Ameaças e Perigos",
+      "path": "packs/ameacas",
+      "type": "Actor",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "duelo-de-dragoes-itens",
+      "label": "Duelo de Dragões — Itens, Armas e Poderes",
+      "path": "packs/itens",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "duelo-de-dragoes-cenas",
+      "label": "Duelo de Dragões — Mapas e Cenas",
+      "path": "packs/cenas",
+      "type": "Scene",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "duelo-de-dragoes-diarios",
+      "label": "Duelo de Dragões — Diários e Handouts",
+      "path": "packs/diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Revista Tormenta20: Duelo de Dragões",
+      "sorting": "m",
+      "color": "#1c4b82",
+      "packs": [
+        "duelo-de-dragoes-aventuras",
+        "duelo-de-dragoes-ameacas",
+        "duelo-de-dragoes-itens",
+        "duelo-de-dragoes-cenas",
+        "duelo-de-dragoes-diarios"
+      ],
+      "folders": []
+    }
+  ],
+  "url": "https://github.com/rpgascencion/duelo-de-dragoes-t20",
+  "manifest": "https://raw.githubusercontent.com/rpgascencion/duelo-de-dragoes-t20/main/module.json",
+  "download": "https://raw.githubusercontent.com/rpgascencion/duelo-de-dragoes-t20/main/duelo-de-dragoes-t20.zip",
+  "readme": "https://raw.githubusercontent.com/rpgascencion/duelo-de-dragoes-t20/main/README.md"
+}
