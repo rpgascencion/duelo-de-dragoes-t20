@@ -1,0 +1,2872 @@
+{
+  "espada_enigma": {
+    "_id": "u0LeU6Ge2I91Ut96",
+    "name": "Espada Enigma",
+    "type": "arma",
+    "img": "modules/duelo-de-dragoes-t20/icons/espada-enigma.webp",
+    "effects": [
+      {
+        "_id": "qhYTp9ooxU42RO71",
+        "name": "Forma Escudo (+1 Defesa como escudo leve)",
+        "img": "modules/duelo-de-dragoes-t20/icons/espada-enigma.webp",
+        "type": "base",
+        "system": {},
+        "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.u0LeU6Ge2I91Ut96",
+        "tint": "#ffffff",
+        "flags": {
+          "tormenta20": {
+            "onuse": false,
+            "durationScene": false,
+            "self": false,
+            "attack": false,
+            "skill": false,
+            "ability": false,
+            "power": false,
+            "equipment": false,
+            "spell": false,
+            "consumable": false,
+            "items": "",
+            "aumenta": false,
+            "custo": ""
+          }
+        },
+        "duration": {
+          "startTime": null,
+          "combat": null,
+          "seconds": null,
+          "rounds": null,
+          "turns": null,
+          "startRound": null,
+          "startTurn": null
+        },
+        "disabled": true,
+        "changes": [
+          {
+            "key": "system.attributes.defesa.bonus",
+            "mode": 2,
+            "value": "1",
+            "priority": null
+          }
+        ],
+        "description": "",
+        "transfer": true,
+        "statuses": [],
+        "sort": 0,
+        "_stats": {
+          "coreVersion": "13.344",
+          "systemId": null,
+          "systemVersion": null,
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      },
+      {
+        "_id": "Z69gEFxAj8dHXkCh",
+        "name": "Forma Lua (Arremesso em alcance curto — usa Pontaria)",
+        "img": "modules/duelo-de-dragoes-t20/icons/espada-enigma.webp",
+        "type": "base",
+        "system": {},
+        "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.u0LeU6Ge2I91Ut96",
+        "tint": "#ffffff",
+        "flags": {
+          "tormenta20": {
+            "onuse": true,
+            "durationScene": false,
+            "self": true,
+            "attack": false,
+            "skill": false,
+            "ability": false,
+            "power": false,
+            "equipment": false,
+            "spell": false,
+            "consumable": false,
+            "items": "",
+            "aumenta": false,
+            "custo": ""
+          }
+        },
+        "duration": {
+          "startTime": null,
+          "combat": null,
+          "seconds": null,
+          "rounds": null,
+          "turns": null,
+          "startRound": null,
+          "startTurn": null
+        },
+        "disabled": true,
+        "changes": [
+          {
+            "key": "pericia",
+            "mode": 5,
+            "value": "pont",
+            "priority": null
+          },
+          {
+            "key": "alcance",
+            "mode": 5,
+            "value": "short",
+            "priority": null
+          }
+        ],
+        "description": "",
+        "transfer": false,
+        "statuses": [],
+        "sort": 10,
+        "_stats": {
+          "coreVersion": "13.344",
+          "systemId": null,
+          "systemVersion": null,
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      },
+      {
+        "_id": "ZLNd0BhM5DZ9v5yj",
+        "name": "Forma Pilar — Adaptável duas mãos (1d8 perfuração)",
+        "img": "modules/duelo-de-dragoes-t20/icons/espada-enigma.webp",
+        "type": "base",
+        "system": {},
+        "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.u0LeU6Ge2I91Ut96",
+        "tint": "#ffffff",
+        "flags": {
+          "tormenta20": {
+            "onuse": true,
+            "durationScene": false,
+            "self": true,
+            "attack": false,
+            "skill": false,
+            "ability": false,
+            "power": false,
+            "equipment": false,
+            "spell": false,
+            "consumable": false,
+            "items": "",
+            "aumenta": false,
+            "custo": ""
+          }
+        },
+        "duration": {
+          "startTime": null,
+          "combat": null,
+          "seconds": null,
+          "rounds": null,
+          "turns": null,
+          "startRound": null,
+          "startTurn": null
+        },
+        "disabled": true,
+        "changes": [
+          {
+            "key": "dano",
+            "mode": 5,
+            "value": "1d8",
+            "priority": null
+          },
+          {
+            "key": "tipoDano",
+            "mode": 5,
+            "value": "perfuracao",
+            "priority": null
+          }
+        ],
+        "description": "",
+        "transfer": false,
+        "statuses": [],
+        "sort": 20,
+        "_stats": {
+          "coreVersion": "13.344",
+          "systemId": null,
+          "systemVersion": null,
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      }
+    ],
+    "folder": "pXITdiKrId8AKd2S",
+    "sort": 200,
+    "flags": {
+      "duelo-de-dragoes-t20": {
+        "adv": 6
+      }
+    },
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "description": {
+        "value": "<p>Essa espada segmentada é capaz de assumir várias formas dependendo de como é empunhada. A arma é um verdadeiro quebra-cabeças marcial e exige uma mente tão afiada quanto a lâmina.</p>\n<p>A <strong>espada enigma</strong> é uma arma híbrida, mas mudar de uma forma para a outra é mais complexo: uma <strong>ação padrão</strong> em vez de uma ação de movimento. A mudança pode ser feita como uma ação de movimento com sucesso em um teste de Conhecimento (CD 20). Se tiver <em>Saque Rápido</em>, pode mudar as formas com uma ação de movimento ou uma ação livre com o teste de Conhecimento. Todas as formas são <strong>ágeis</strong> e <strong>desbalanceadas</strong>.</p>\n<ul>\n<li><strong>Serpente:</strong> forma básica da espada enigma; arma ágil e alongada (1d6 corte, 19/x2).</li>\n<li><strong>Escudo:</strong> a lâmina se enrola em formato de círculo, funcionando como um escudo leve (+1 Defesa). Você perde o bônus na Defesa do escudo por uma rodada se atacar com a espada enigma. Mesmo nesta forma, a arma não pode receber melhorias e encantos específicos para escudos.</li>\n<li><strong>Lua:</strong> a lâmina fica na forma de uma letra C. Pode ser arremessada em alcance curto. Se fizer um acerto crítico, ela ricocheteia e volta para a sua mão.</li>\n<li><strong>Pilar:</strong> todos os segmentos ficam travados na forma de uma haste pontiaguda; é uma arma adaptável (1d8 com duas mãos) e alongada.</li>\n</ul>\n<hr>\n<p><strong>Habilidade de arma — Híbrida:</strong> possui dois ou mais modos de uso. Ao usar a arma, você considera apenas as características do modo ativo e aplica apenas habilidades e efeitos que afetem este modo. Aplicar melhorias e encantos em uma arma híbrida custa o <strong>dobro do preço em tibares</strong>.</p>\n<p><em>Automação: na aba Efeitos da arma, ligue \"Forma Escudo\" para o +1 de Defesa; ao rolar ataque, marque \"Forma Lua\" (arremesso/Pontaria) ou \"Forma Pilar\" (duas mãos 1d8 perfuração).</em></p>",
+        "unidentified": ""
+      },
+      "source": "Revista Tormenta20 #6 (Duelo de Dragões), p. 23",
+      "equipado": 0,
+      "equipado2": {
+        "slot": 0,
+        "type": "hand"
+      },
+      "carregado": true,
+      "peso": 1,
+      "espacos": 1,
+      "qtd": 1,
+      "preco": 750,
+      "pv": {
+        "value": 5,
+        "max": 5
+      },
+      "rd": 10,
+      "ativacao": {
+        "execucao": "action",
+        "custo": 0,
+        "qtd": "",
+        "condicao": "",
+        "special": ""
+      },
+      "consume": {
+        "type": "",
+        "target": "",
+        "amount": 0,
+        "mpMultiplier": false
+      },
+      "duracao": {
+        "units": "inst",
+        "value": 0,
+        "special": ""
+      },
+      "range": {
+        "units": "",
+        "value": 0
+      },
+      "alcance": "",
+      "alvo": "",
+      "area": "",
+      "upgrades": {
+        "melhoria1": "",
+        "melhoria2": "",
+        "melhoria3": "",
+        "melhoria4": "",
+        "material": "",
+        "encanto1": "",
+        "encanto2": "",
+        "encanto3": ""
+      },
+      "enableAutoUpgrades": true,
+      "rolls": [
+        {
+          "name": "Ataque",
+          "key": "ataque0",
+          "type": "ataque",
+          "parts": [
+            [
+              "1d20",
+              "",
+              ""
+            ],
+            [
+              "luta",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          "adaptavel": "",
+          "versatil": ""
+        },
+        {
+          "name": "Dano",
+          "key": "dano1",
+          "type": "dano",
+          "parts": [
+            [
+              "1d6",
+              "corte",
+              ""
+            ],
+            [
+              "@for",
+              "",
+              ""
+            ]
+          ],
+          "adaptavel": "1d8",
+          "versatil": ""
+        }
+      ],
+      "ataques": 0,
+      "tipoUso": "exo",
+      "proficiencia": "exotica",
+      "proposito": "corpo-a-corpo",
+      "empunhadura": "uma",
+      "criticoM": 19,
+      "criticoX": 2,
+      "propriedades": {
+        "ada": false,
+        "agi": true,
+        "alo": true,
+        "arr": false,
+        "des": true,
+        "dst": false,
+        "dup": false,
+        "hib": true,
+        "mun": false,
+        "ver": false,
+        "adaptavel": false,
+        "agil": true,
+        "alongada": true,
+        "arremesso": false,
+        "ataqueDistancia": false,
+        "duasMaos": false,
+        "dupla": false,
+        "leve": false,
+        "municao": false,
+        "versatil": false
+      },
+      "size": "normal",
+      "origin": "",
+      "tags": [
+        "Duelo de Dragões",
+        "Exótica",
+        "Híbrida"
+      ],
+      "rolltags": [],
+      "automationtags": [],
+      "chatFlavor": "",
+      "chatGif": ""
+    },
+    "_stats": {
+      "systemId": "tormenta20",
+      "systemVersion": "1.5.015",
+      "coreVersion": "13.344",
+      "createdTime": 1795742000000,
+      "modifiedTime": 1795742000000,
+      "lastModifiedBy": "t20builder000000",
+      "duplicateSource": null,
+      "exportSource": null,
+      "compendiumSource": null
+    }
+  },
+  "cetro_usurpado": {
+    "_id": "JAdsgOxQkx6nHgTy",
+    "name": "Cetro do Poder Usurpado",
+    "type": "equipamento",
+    "img": "modules/duelo-de-dragoes-t20/icons/cetro-usurpado.webp",
+    "effects": [
+      {
+        "_id": "8rKTsFxjQh9bSbRQ",
+        "name": "Já possui Raio Arcano (+1 passo no Raio Arcano)",
+        "img": "modules/duelo-de-dragoes-t20/icons/cetro-usurpado.webp",
+        "type": "base",
+        "system": {},
+        "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.JAdsgOxQkx6nHgTy",
+        "tint": "#ffffff",
+        "flags": {
+          "tormenta20": {
+            "onuse": true,
+            "durationScene": false,
+            "self": true,
+            "attack": false,
+            "skill": false,
+            "ability": false,
+            "power": true,
+            "equipment": false,
+            "spell": false,
+            "consumable": false,
+            "items": "Raio Arcano",
+            "aumenta": false,
+            "custo": ""
+          }
+        },
+        "duration": {
+          "startTime": null,
+          "combat": null,
+          "seconds": null,
+          "rounds": null,
+          "turns": null,
+          "startRound": null,
+          "startTurn": null
+        },
+        "disabled": true,
+        "changes": [
+          {
+            "key": "passos",
+            "mode": 0,
+            "value": "1",
+            "priority": null
+          }
+        ],
+        "description": "",
+        "transfer": true,
+        "statuses": [],
+        "sort": 0,
+        "_stats": {
+          "coreVersion": "13.344",
+          "systemId": null,
+          "systemVersion": null,
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      },
+      {
+        "_id": "NIfjEOTdmbnj0Yt5",
+        "name": "Kallyanach (+1 passo adicional no Raio Arcano)",
+        "img": "modules/duelo-de-dragoes-t20/icons/cetro-usurpado.webp",
+        "type": "base",
+        "system": {},
+        "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.JAdsgOxQkx6nHgTy",
+        "tint": "#ffffff",
+        "flags": {
+          "tormenta20": {
+            "onuse": true,
+            "durationScene": false,
+            "self": true,
+            "attack": false,
+            "skill": false,
+            "ability": false,
+            "power": true,
+            "equipment": false,
+            "spell": false,
+            "consumable": false,
+            "items": "Raio Arcano",
+            "aumenta": false,
+            "custo": ""
+          }
+        },
+        "duration": {
+          "startTime": null,
+          "combat": null,
+          "seconds": null,
+          "rounds": null,
+          "turns": null,
+          "startRound": null,
+          "startTurn": null
+        },
+        "disabled": true,
+        "changes": [
+          {
+            "key": "passos",
+            "mode": 0,
+            "value": "1",
+            "priority": null
+          }
+        ],
+        "description": "",
+        "transfer": true,
+        "statuses": [],
+        "sort": 10,
+        "_stats": {
+          "coreVersion": "13.344",
+          "systemId": null,
+          "systemVersion": null,
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      },
+      {
+        "_id": "gQgOOz7fNNbuyfJQ",
+        "name": "Feiticeiro Linhagem Dracônica (+2 CD no Raio Arcano)",
+        "img": "modules/duelo-de-dragoes-t20/icons/cetro-usurpado.webp",
+        "type": "base",
+        "system": {},
+        "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.JAdsgOxQkx6nHgTy",
+        "tint": "#ffffff",
+        "flags": {
+          "tormenta20": {
+            "onuse": true,
+            "durationScene": false,
+            "self": true,
+            "attack": false,
+            "skill": false,
+            "ability": false,
+            "power": true,
+            "equipment": false,
+            "spell": false,
+            "consumable": false,
+            "items": "Raio Arcano",
+            "aumenta": false,
+            "custo": ""
+          }
+        },
+        "duration": {
+          "startTime": null,
+          "combat": null,
+          "seconds": null,
+          "rounds": null,
+          "turns": null,
+          "startRound": null,
+          "startTurn": null
+        },
+        "disabled": true,
+        "changes": [
+          {
+            "key": "cd",
+            "mode": 2,
+            "value": "2",
+            "priority": null
+          }
+        ],
+        "description": "",
+        "transfer": true,
+        "statuses": [],
+        "sort": 20,
+        "_stats": {
+          "coreVersion": "13.344",
+          "systemId": null,
+          "systemVersion": null,
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      },
+      {
+        "_id": "QuHBPMaHHyxODCDR",
+        "name": "Devoto de Kallyadranoch — Raio Elemental: Ácido (1 PM)",
+        "img": "modules/duelo-de-dragoes-t20/icons/cetro-usurpado.webp",
+        "type": "base",
+        "system": {},
+        "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.JAdsgOxQkx6nHgTy",
+        "tint": "#ffffff",
+        "flags": {
+          "tormenta20": {
+            "onuse": true,
+            "durationScene": false,
+            "self": true,
+            "attack": false,
+            "skill": false,
+            "ability": false,
+            "power": false,
+            "equipment": false,
+            "spell": false,
+            "consumable": false,
+            "items": "",
+            "aumenta": false,
+            "custo": "1"
+          }
+        },
+        "duration": {
+          "startTime": null,
+          "combat": null,
+          "seconds": null,
+          "rounds": null,
+          "turns": null,
+          "startRound": null,
+          "startTurn": null
+        },
+        "disabled": true,
+        "changes": [
+          {
+            "key": "tipoDano",
+            "mode": 5,
+            "value": "acido",
+            "priority": null
+          }
+        ],
+        "description": "",
+        "transfer": false,
+        "statuses": [],
+        "sort": 30,
+        "_stats": {
+          "coreVersion": "13.344",
+          "systemId": null,
+          "systemVersion": null,
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      },
+      {
+        "_id": "3pIbQwdChkttbhX8",
+        "name": "Devoto de Kallyadranoch — Raio Elemental: Eletricidade (1 PM)",
+        "img": "modules/duelo-de-dragoes-t20/icons/cetro-usurpado.webp",
+        "type": "base",
+        "system": {},
+        "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.JAdsgOxQkx6nHgTy",
+        "tint": "#ffffff",
+        "flags": {
+          "tormenta20": {
+            "onuse": true,
+            "durationScene": false,
+            "self": true,
+            "attack": false,
+            "skill": false,
+            "ability": false,
+            "power": false,
+            "equipment": false,
+            "spell": false,
+            "consumable": false,
+            "items": "",
+            "aumenta": false,
+            "custo": "1"
+          }
+        },
+        "duration": {
+          "startTime": null,
+          "combat": null,
+          "seconds": null,
+          "rounds": null,
+          "turns": null,
+          "startRound": null,
+          "startTurn": null
+        },
+        "disabled": true,
+        "changes": [
+          {
+            "key": "tipoDano",
+            "mode": 5,
+            "value": "eletricidade",
+            "priority": null
+          }
+        ],
+        "description": "",
+        "transfer": false,
+        "statuses": [],
+        "sort": 40,
+        "_stats": {
+          "coreVersion": "13.344",
+          "systemId": null,
+          "systemVersion": null,
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      },
+      {
+        "_id": "JcPJY8wVjOZRC4ZA",
+        "name": "Devoto de Kallyadranoch — Raio Elemental: Fogo (1 PM)",
+        "img": "modules/duelo-de-dragoes-t20/icons/cetro-usurpado.webp",
+        "type": "base",
+        "system": {},
+        "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.JAdsgOxQkx6nHgTy",
+        "tint": "#ffffff",
+        "flags": {
+          "tormenta20": {
+            "onuse": true,
+            "durationScene": false,
+            "self": true,
+            "attack": false,
+            "skill": false,
+            "ability": false,
+            "power": false,
+            "equipment": false,
+            "spell": false,
+            "consumable": false,
+            "items": "",
+            "aumenta": false,
+            "custo": "1"
+          }
+        },
+        "duration": {
+          "startTime": null,
+          "combat": null,
+          "seconds": null,
+          "rounds": null,
+          "turns": null,
+          "startRound": null,
+          "startTurn": null
+        },
+        "disabled": true,
+        "changes": [
+          {
+            "key": "tipoDano",
+            "mode": 5,
+            "value": "fogo",
+            "priority": null
+          }
+        ],
+        "description": "",
+        "transfer": false,
+        "statuses": [],
+        "sort": 50,
+        "_stats": {
+          "coreVersion": "13.344",
+          "systemId": null,
+          "systemVersion": null,
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      },
+      {
+        "_id": "cSGguBFDGGbUuMWN",
+        "name": "Devoto de Kallyadranoch — Raio Elemental: Frio (1 PM)",
+        "img": "modules/duelo-de-dragoes-t20/icons/cetro-usurpado.webp",
+        "type": "base",
+        "system": {},
+        "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.JAdsgOxQkx6nHgTy",
+        "tint": "#ffffff",
+        "flags": {
+          "tormenta20": {
+            "onuse": true,
+            "durationScene": false,
+            "self": true,
+            "attack": false,
+            "skill": false,
+            "ability": false,
+            "power": false,
+            "equipment": false,
+            "spell": false,
+            "consumable": false,
+            "items": "",
+            "aumenta": false,
+            "custo": "1"
+          }
+        },
+        "duration": {
+          "startTime": null,
+          "combat": null,
+          "seconds": null,
+          "rounds": null,
+          "turns": null,
+          "startRound": null,
+          "startTurn": null
+        },
+        "disabled": true,
+        "changes": [
+          {
+            "key": "tipoDano",
+            "mode": 5,
+            "value": "frio",
+            "priority": null
+          }
+        ],
+        "description": "",
+        "transfer": false,
+        "statuses": [],
+        "sort": 60,
+        "_stats": {
+          "coreVersion": "13.344",
+          "systemId": null,
+          "systemVersion": null,
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      },
+      {
+        "_id": "xaKHjaHyQJRGBTxg",
+        "name": "Devoto de Kallyadranoch — Já possui Raio Elemental (–1 PM)",
+        "img": "modules/duelo-de-dragoes-t20/icons/cetro-usurpado.webp",
+        "type": "base",
+        "system": {},
+        "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.JAdsgOxQkx6nHgTy",
+        "tint": "#ffffff",
+        "flags": {
+          "tormenta20": {
+            "onuse": true,
+            "durationScene": false,
+            "self": false,
+            "attack": false,
+            "skill": false,
+            "ability": false,
+            "power": true,
+            "equipment": false,
+            "spell": false,
+            "consumable": false,
+            "items": "Raio Arcano; Raio Elemental",
+            "aumenta": false,
+            "custo": "-1"
+          }
+        },
+        "duration": {
+          "startTime": null,
+          "combat": null,
+          "seconds": null,
+          "rounds": null,
+          "turns": null,
+          "startRound": null,
+          "startTurn": null
+        },
+        "disabled": true,
+        "changes": [],
+        "description": "",
+        "transfer": true,
+        "statuses": [],
+        "sort": 70,
+        "_stats": {
+          "coreVersion": "13.344",
+          "systemId": null,
+          "systemVersion": null,
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      },
+      {
+        "_id": "GFIWVcki2sPoyJSd",
+        "name": "CD por Inteligência (atributo-chave)",
+        "img": "modules/duelo-de-dragoes-t20/icons/cetro-usurpado.webp",
+        "type": "base",
+        "system": {},
+        "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.JAdsgOxQkx6nHgTy",
+        "tint": "#ffffff",
+        "flags": {
+          "tormenta20": {
+            "onuse": true,
+            "durationScene": false,
+            "self": true,
+            "attack": false,
+            "skill": false,
+            "ability": false,
+            "power": false,
+            "equipment": false,
+            "spell": false,
+            "consumable": false,
+            "items": "",
+            "aumenta": false,
+            "custo": ""
+          }
+        },
+        "duration": {
+          "startTime": null,
+          "combat": null,
+          "seconds": null,
+          "rounds": null,
+          "turns": null,
+          "startRound": null,
+          "startTurn": null
+        },
+        "disabled": true,
+        "changes": [
+          {
+            "key": "atributoCD",
+            "mode": 5,
+            "value": "int",
+            "priority": null
+          }
+        ],
+        "description": "",
+        "transfer": false,
+        "statuses": [],
+        "sort": 80,
+        "_stats": {
+          "coreVersion": "13.344",
+          "systemId": null,
+          "systemVersion": null,
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      },
+      {
+        "_id": "NIyXbuRuKrnSNgDB",
+        "name": "CD por Sabedoria (atributo-chave)",
+        "img": "modules/duelo-de-dragoes-t20/icons/cetro-usurpado.webp",
+        "type": "base",
+        "system": {},
+        "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.JAdsgOxQkx6nHgTy",
+        "tint": "#ffffff",
+        "flags": {
+          "tormenta20": {
+            "onuse": true,
+            "durationScene": false,
+            "self": true,
+            "attack": false,
+            "skill": false,
+            "ability": false,
+            "power": false,
+            "equipment": false,
+            "spell": false,
+            "consumable": false,
+            "items": "",
+            "aumenta": false,
+            "custo": ""
+          }
+        },
+        "duration": {
+          "startTime": null,
+          "combat": null,
+          "seconds": null,
+          "rounds": null,
+          "turns": null,
+          "startRound": null,
+          "startTurn": null
+        },
+        "disabled": true,
+        "changes": [
+          {
+            "key": "atributoCD",
+            "mode": 5,
+            "value": "sab",
+            "priority": null
+          }
+        ],
+        "description": "",
+        "transfer": false,
+        "statuses": [],
+        "sort": 90,
+        "_stats": {
+          "coreVersion": "13.344",
+          "systemId": null,
+          "systemVersion": null,
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      }
+    ],
+    "folder": "yFNc6rGsgYgmugyp",
+    "sort": 100,
+    "flags": {
+      "duelo-de-dragoes-t20": {
+        "adv": 6
+      }
+    },
+    "ownership": {
+      "default": 0
+    },
+    "system": {
+      "description": {
+        "value": "<p>Esse cetro se parece com a pata de um dragão segurando um orbe em sua extremidade. <strong>Acessório menor, T$ 9.000.</strong></p>\n<p>Quando o empunha, você pode usar o poder <strong>Raio Arcano</strong> (ação padrão, alcance curto, 1d8 de dano de essência por círculo de magia [mínimo 1d8], Reflexos CD atributo-chave de magias ou Car reduz à metade); se já possuir <em>Raio Arcano</em>, em vez disso cada dado de dano aumenta em um passo.</p>\n<p>O cetro concede habilidades adicionais conforme sua ligação com dragões:</p>\n<ul>\n<li><strong>Devoto de Kallyadranoch:</strong> pode usar também o poder <em>Raio Elemental</em> (1 PM: muda dano para ácido, eletricidade, fogo ou frio e aplica efeito adicional); se já o possuir, em vez disso seu custo é reduzido a 0 PM.</li>\n<li><strong>Kallyanach:</strong> o dano do seu Raio Arcano aumenta em 1 passo adicional.</li>\n<li><strong>Feiticeiro de Linhagem Dracônica:</strong> a CD para resistir ao seu Raio aumenta em +2.</li>\n</ul>\n<p><em>Automação: você pode rolar o Raio Arcano direto pelo cetro (com efeitos de uso para trocar o atributo da CD, subir passos ou ativar Raio Elemental) — e, se você já tiver o poder Raio Arcano na ficha, ative os efeitos correspondentes na aba Efeitos do cetro.</em></p>",
+        "unidentified": ""
+      },
+      "source": "Revista Tormenta20 #6 (Duelo de Dragões), p. 24",
+      "equipado": false,
+      "equipado2": {
+        "slot": 0,
+        "type": "hand"
+      },
+      "carregado": true,
+      "peso": 1,
+      "espacos": 1,
+      "qtd": 1,
+      "preco": 9000,
+      "pv": {
+        "value": 5,
+        "max": 5
+      },
+      "rd": 5,
+      "ativacao": {
+        "execucao": "action",
+        "custo": 0,
+        "qtd": "",
+        "condicao": "",
+        "special": ""
+      },
+      "consume": {
+        "type": "",
+        "target": "",
+        "amount": 0,
+        "mpMultiplier": false
+      },
+      "duracao": {
+        "units": "inst",
+        "value": 0,
+        "special": ""
+      },
+      "range": {
+        "units": "",
+        "value": 0
+      },
+      "alcance": "short",
+      "alvo": "1 criatura",
+      "area": "",
+      "resistencia": {
+        "pericia": "refl",
+        "atributo": "car",
+        "bonus": 0,
+        "txt": "Reflexos reduz à metade"
+      },
+      "upgrades": {
+        "melhoria1": "",
+        "melhoria2": "",
+        "melhoria3": "",
+        "melhoria4": "",
+        "material": "",
+        "encanto1": "",
+        "encanto2": "",
+        "encanto3": ""
+      },
+      "enableAutoUpgrades": true,
+      "rolls": [
+        {
+          "name": "Raio Arcano",
+          "key": "dano0",
+          "type": "dano",
+          "parts": [
+            [
+              "(max(1, @circulo))d8",
+              "essencia",
+              ""
+            ]
+          ],
+          "adaptavel": "",
+          "versatil": ""
+        }
+      ],
+      "armadura": {
+        "maxAtr": 0,
+        "penalidade": 0,
+        "value": 0
+      },
+      "tipo": "acessorio",
+      "origin": "",
+      "tags": [
+        "Duelo de Dragões",
+        "Acessório Menor"
+      ],
+      "rolltags": [],
+      "automationtags": [],
+      "chatFlavor": "",
+      "chatGif": ""
+    },
+    "_stats": {
+      "systemId": "tormenta20",
+      "systemVersion": "1.5.015",
+      "coreVersion": "13.344",
+      "createdTime": 1795742000000,
+      "modifiedTime": 1795742000000,
+      "lastModifiedBy": "t20builder000000",
+      "duplicateSource": null,
+      "exportSource": null,
+      "compendiumSource": null
+    }
+  },
+  "naidora": [
+    {
+      "_id": "pNdallCJ81xfNi3h",
+      "name": "Naidora",
+      "type": "race",
+      "img": "modules/duelo-de-dragoes-t20/icons/naidora.webp",
+      "effects": [],
+      "folder": "vcJLlm1VtUc5QoWI",
+      "sort": 100,
+      "flags": {
+        "duelo-de-dragoes-t20": {
+          "adv": 6
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Descendentes de Hydora, Dragão-Rei dos Ventos, e da exploradora elfa Hana, os <strong>naidora</strong> (<em>nailanandora</em> ou elfos-do-céu) são elfos alados de pele azulada extremamente raros, com grandes asas plumadas.</p>\n<ul>\n<li><strong>Atributos:</strong> Destreza +2, Carisma +1, Constituição –1.</li>\n<li><strong>Alma das Nuvens:</strong> resistência a encantamento +2.</li>\n<li><strong>Asas Emplumadas:</strong> 1 PM por rodada para voar 12m, recebendo +2 na Defesa e em Reflexos enquanto voa dessa forma.</li>\n<li><strong>Sentidos Élficos:</strong> visão na penumbra e +2 em Misticismo e Percepção.</li>\n<li><strong>Longevidade:</strong> ×5.</li>\n<li><strong>Devotos:</strong> Hyninn, Kallyadranoch, Nimb.</li>\n</ul>",
+          "unidentified": ""
+        },
+        "source": "Revista Tormenta20 #6 (Duelo de Dragões), p. 15-16",
+        "origin": "",
+        "tags": [
+          "Naidora",
+          "Duelo de Dragões"
+        ],
+        "rolltags": [],
+        "automationtags": [],
+        "chatFlavor": "",
+        "chatGif": "",
+        "atributos": {
+          "for": 0,
+          "des": 2,
+          "con": -1,
+          "int": 0,
+          "sab": 0,
+          "car": 1
+        },
+        "atributosDinamicos": {
+          "value": [],
+          "description": ""
+        },
+        "grants": [
+          {
+            "title": "Habilidades de Raça — Naidora",
+            "desc": "",
+            "type": "multi",
+            "choices": [
+              {
+                "uuid": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.vRbFWoG4GNkjYsMh"
+              },
+              {
+                "uuid": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.HLwGberJQ0bfW598"
+              },
+              {
+                "uuid": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.5tl8CC9UcJ1rbhX7"
+              }
+            ]
+          }
+        ],
+        "skills": []
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.015",
+        "coreVersion": "13.344",
+        "createdTime": 1795742000000,
+        "modifiedTime": 1795742000000,
+        "lastModifiedBy": "t20builder000000",
+        "duplicateSource": null,
+        "exportSource": null,
+        "compendiumSource": null
+      }
+    },
+    {
+      "_id": "vRbFWoG4GNkjYsMh",
+      "name": "Alma das Nuvens",
+      "type": "poder",
+      "img": "modules/duelo-de-dragoes-t20/icons/naidora.webp",
+      "effects": [
+        {
+          "_id": "vu3Lcycllt67iqKJ",
+          "name": "Alma das Nuvens (+2 em resistências contra encantamento)",
+          "img": "modules/duelo-de-dragoes-t20/icons/naidora.webp",
+          "type": "base",
+          "system": {},
+          "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.vRbFWoG4GNkjYsMh",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": false,
+              "attack": false,
+              "skill": true,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "Fortitude; Reflexos; Vontade",
+              "aumenta": false,
+              "custo": ""
+            }
+          },
+          "duration": {
+            "startTime": null,
+            "combat": null,
+            "seconds": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "changes": [
+            {
+              "key": "roll",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            }
+          ],
+          "description": "",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_stats": {
+            "coreVersion": "13.344",
+            "systemId": null,
+            "systemVersion": null,
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "folder": "vcJLlm1VtUc5QoWI",
+      "sort": 200,
+      "flags": {
+        "duelo-de-dragoes-t20": {
+          "adv": 6
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Você recebe resistência a encantamento +2.</p>",
+          "unidentified": ""
+        },
+        "source": "Revista Tormenta20 #6 (Duelo de Dragões), p. 15-16",
+        "ativacao": {
+          "execucao": "passive",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "none",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "raca",
+        "subtipo": "Naidora",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [
+          "Naidora"
+        ],
+        "rolltags": [],
+        "automationtags": [],
+        "chatGif": ""
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.015",
+        "coreVersion": "13.344",
+        "createdTime": 1795742000000,
+        "modifiedTime": 1795742000000,
+        "lastModifiedBy": "t20builder000000",
+        "duplicateSource": null,
+        "exportSource": null,
+        "compendiumSource": null
+      }
+    },
+    {
+      "_id": "HLwGberJQ0bfW598",
+      "name": "Asas Emplumadas",
+      "type": "poder",
+      "img": "modules/duelo-de-dragoes-t20/icons/naidora.webp",
+      "effects": [
+        {
+          "_id": "psQzF5wnUj6BxVVl",
+          "name": "Asas Emplumadas (Voo 12m, +2 Defesa, +2 Reflexos)",
+          "img": "modules/duelo-de-dragoes-t20/icons/naidora.webp",
+          "type": "base",
+          "system": {},
+          "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.HLwGberJQ0bfW598",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": false,
+              "durationScene": false,
+              "self": false,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": ""
+            }
+          },
+          "duration": {
+            "startTime": null,
+            "combat": null,
+            "seconds": null,
+            "rounds": 1,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "changes": [
+            {
+              "key": "system.attributes.movement.fly",
+              "mode": 4,
+              "value": "12",
+              "priority": null
+            },
+            {
+              "key": "system.attributes.defesa.bonus",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            },
+            {
+              "key": "system.pericias.refl.bonus",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            }
+          ],
+          "description": "",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_stats": {
+            "coreVersion": "13.344",
+            "systemId": null,
+            "systemVersion": null,
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "folder": "vcJLlm1VtUc5QoWI",
+      "sort": 300,
+      "flags": {
+        "duelo-de-dragoes-t20": {
+          "adv": 6
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Você pode gastar 1 PM por rodada para voar com deslocamento 12m. Enquanto está voando dessa forma, você recebe +2 na Defesa e em Reflexos.</p>",
+          "unidentified": ""
+        },
+        "source": "Revista Tormenta20 #6 (Duelo de Dragões), p. 15-16",
+        "ativacao": {
+          "execucao": "free",
+          "custo": 1,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 1,
+          "units": "round",
+          "special": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "none",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "raca",
+        "subtipo": "Naidora",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [
+          "Naidora"
+        ],
+        "rolltags": [],
+        "automationtags": [],
+        "chatGif": ""
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.015",
+        "coreVersion": "13.344",
+        "createdTime": 1795742000000,
+        "modifiedTime": 1795742000000,
+        "lastModifiedBy": "t20builder000000",
+        "duplicateSource": null,
+        "exportSource": null,
+        "compendiumSource": null
+      }
+    },
+    {
+      "_id": "5tl8CC9UcJ1rbhX7",
+      "name": "Sentidos Élficos (Naidora)",
+      "type": "poder",
+      "img": "modules/duelo-de-dragoes-t20/icons/naidora.webp",
+      "effects": [
+        {
+          "_id": "ctT5IOq1OK0XfLyW",
+          "name": "Sentidos Élficos (Visão na Penumbra, +2 Misticismo e Percepção)",
+          "img": "modules/duelo-de-dragoes-t20/icons/naidora.webp",
+          "type": "base",
+          "system": {},
+          "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.5tl8CC9UcJ1rbhX7",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": false,
+              "durationScene": false,
+              "self": false,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": ""
+            }
+          },
+          "duration": {
+            "startTime": null,
+            "combat": null,
+            "seconds": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": false,
+          "changes": [
+            {
+              "key": "system.attributes.sentidos.value",
+              "mode": 2,
+              "value": "penumbra",
+              "priority": null
+            },
+            {
+              "key": "system.pericias.mist.bonus",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            },
+            {
+              "key": "system.pericias.perc.bonus",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            }
+          ],
+          "description": "",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_stats": {
+            "coreVersion": "13.344",
+            "systemId": null,
+            "systemVersion": null,
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "folder": "vcJLlm1VtUc5QoWI",
+      "sort": 400,
+      "flags": {
+        "duelo-de-dragoes-t20": {
+          "adv": 6
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Você recebe visão na penumbra e +2 em Misticismo e Percepção.</p>",
+          "unidentified": ""
+        },
+        "source": "Revista Tormenta20 #6 (Duelo de Dragões), p. 15-16",
+        "ativacao": {
+          "execucao": "passive",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "none",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "raca",
+        "subtipo": "Naidora",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [
+          "Naidora"
+        ],
+        "rolltags": [],
+        "automationtags": [],
+        "chatGif": ""
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.015",
+        "coreVersion": "13.344",
+        "createdTime": 1795742000000,
+        "modifiedTime": 1795742000000,
+        "lastModifiedBy": "t20builder000000",
+        "duplicateSource": null,
+        "exportSource": null,
+        "compendiumSource": null
+      }
+    }
+  ],
+  "cavaleiro_ceruleo": [
+    {
+      "_id": "C3zIELpqI6doAjeA",
+      "name": "Voar é Viver (Marca)",
+      "type": "poder",
+      "img": "modules/duelo-de-dragoes-t20/icons/cavaleiro-ceruleo.webp",
+      "effects": [
+        {
+          "_id": "o3IwH67xnZ9fieKo",
+          "name": "Voar é Viver — Asas Mágicas (Voo 12m, cena)",
+          "img": "modules/duelo-de-dragoes-t20/icons/cavaleiro-ceruleo.webp",
+          "type": "base",
+          "system": {},
+          "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.C3zIELpqI6doAjeA",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": false,
+              "durationScene": true,
+              "self": false,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": ""
+            }
+          },
+          "duration": {
+            "startTime": null,
+            "combat": null,
+            "seconds": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "changes": [
+            {
+              "key": "system.attributes.movement.fly",
+              "mode": 4,
+              "value": "12",
+              "priority": null
+            }
+          ],
+          "description": "",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_stats": {
+            "coreVersion": "13.344",
+            "systemId": null,
+            "systemVersion": null,
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "wMFmkMiBLwaEgKlB",
+          "name": "Voar é Viver — Montaria já voadora (+6m Voo, cena)",
+          "img": "modules/duelo-de-dragoes-t20/icons/cavaleiro-ceruleo.webp",
+          "type": "base",
+          "system": {},
+          "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.C3zIELpqI6doAjeA",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": false,
+              "durationScene": true,
+              "self": false,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": ""
+            }
+          },
+          "duration": {
+            "startTime": null,
+            "combat": null,
+            "seconds": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "changes": [
+            {
+              "key": "system.attributes.movement.fly",
+              "mode": 2,
+              "value": "6",
+              "priority": null
+            }
+          ],
+          "description": "",
+          "transfer": true,
+          "statuses": [],
+          "sort": 10,
+          "_stats": {
+            "coreVersion": "13.344",
+            "systemId": null,
+            "systemVersion": null,
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "folder": "4FS4yFZnBA6DaXbF",
+      "sort": 100,
+      "flags": {
+        "duelo-de-dragoes-t20": {
+          "adv": 6
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>Marca da Distinção — Cavaleiro Cerúleo.</strong> A liberdade dos cavaleiros cerúleos dá asas às suas montarias. Se estiver montado, você pode gastar 1 PM para que sua montaria ganhe asas mágicas até o fim da cena. Uma montaria com essas asas fornece deslocamento de voo 12m (além de seus demais benefícios). Caso ela já forneça esse tipo de deslocamento, em vez disso seu deslocamento de voo aumenta em +6m. Além disso, se já não seguia o Código de Honra (<em>Tormenta20</em>, p. 53), passa a segui-lo.</p>\n<hr>\n<p><strong>Admissão:</strong> o candidato deve ser aceito no Castelo Monteclaro (por fama heroica ou recomendação de outro cavaleiro cerúleo), passar pela observação de Sir Aegoron e cavaleiros experientes — incluindo pelo menos uma missão pela Ordem para demonstrar honra e um “coração livre” — e concluir o <em>Teste das Duas Asas</em> (encontrar sua montaria no centro do labirinto de Monteclaro e saltar junto dela pelo abismo, confiando na salvação dos demais cavaleiros).</p>",
+          "unidentified": ""
+        },
+        "source": "Revista Tormenta20 #6 (Duelo de Dragões), p. 16-17",
+        "ativacao": {
+          "execucao": "free",
+          "custo": 1,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "scene",
+          "special": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "none",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "distincao",
+        "subtipo": "Cavaleiro Cerúleo",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [
+          "Cavaleiro Cerúleo"
+        ],
+        "rolltags": [],
+        "automationtags": [],
+        "chatGif": ""
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.015",
+        "coreVersion": "13.344",
+        "createdTime": 1795740000000,
+        "modifiedTime": 1795740000000,
+        "lastModifiedBy": "t20builder000000",
+        "duplicateSource": null,
+        "exportSource": null,
+        "compendiumSource": null
+      }
+    },
+    {
+      "_id": "t8khyArDBEcJ2rcu",
+      "name": "Investida Cerúlea",
+      "type": "poder",
+      "img": "modules/duelo-de-dragoes-t20/icons/cavaleiro-ceruleo.webp",
+      "effects": [
+        {
+          "_id": "P2C774eyVF1TjDul",
+          "name": "Investida Cerúlea — 1–2 poderes (1 PM: +1d8 dano)",
+          "img": "modules/duelo-de-dragoes-t20/icons/cavaleiro-ceruleo.webp",
+          "type": "base",
+          "system": {},
+          "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.t8khyArDBEcJ2rcu",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": false,
+              "attack": true,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": "1"
+            }
+          },
+          "duration": {
+            "startTime": null,
+            "combat": null,
+            "seconds": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "changes": [
+            {
+              "key": "dano",
+              "mode": 2,
+              "value": "1d8",
+              "priority": null
+            }
+          ],
+          "description": "",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_stats": {
+            "coreVersion": "13.344",
+            "systemId": null,
+            "systemVersion": null,
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "NYOxt8PmYdcxnqb3",
+          "name": "Investida Cerúlea — 3–4 poderes (1 PM: +1d10 dano)",
+          "img": "modules/duelo-de-dragoes-t20/icons/cavaleiro-ceruleo.webp",
+          "type": "base",
+          "system": {},
+          "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.t8khyArDBEcJ2rcu",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": false,
+              "attack": true,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": "1"
+            }
+          },
+          "duration": {
+            "startTime": null,
+            "combat": null,
+            "seconds": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "changes": [
+            {
+              "key": "dano",
+              "mode": 2,
+              "value": "1d10",
+              "priority": null
+            }
+          ],
+          "description": "",
+          "transfer": true,
+          "statuses": [],
+          "sort": 10,
+          "_stats": {
+            "coreVersion": "13.344",
+            "systemId": null,
+            "systemVersion": null,
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "amV5CY5cWFKjCXnB",
+          "name": "Investida Cerúlea — 5 poderes (1 PM: +1d12 dano)",
+          "img": "modules/duelo-de-dragoes-t20/icons/cavaleiro-ceruleo.webp",
+          "type": "base",
+          "system": {},
+          "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.t8khyArDBEcJ2rcu",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": false,
+              "attack": true,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": "1"
+            }
+          },
+          "duration": {
+            "startTime": null,
+            "combat": null,
+            "seconds": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "changes": [
+            {
+              "key": "dano",
+              "mode": 2,
+              "value": "1d12",
+              "priority": null
+            }
+          ],
+          "description": "",
+          "transfer": true,
+          "statuses": [],
+          "sort": 20,
+          "_stats": {
+            "coreVersion": "13.344",
+            "systemId": null,
+            "systemVersion": null,
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "folder": "4FS4yFZnBA6DaXbF",
+      "sort": 200,
+      "flags": {
+        "duelo-de-dragoes-t20": {
+          "adv": 6
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>A primeira técnica de um cavaleiro cerúleo. Um oponente no chão é uma presa fácil para um ginete em plena velocidade.</p>\n<p>Quando faz uma investida montada usando uma montaria voadora, você pode gastar 1 PM. Caso faça isso, seu movimento de subida não custa o dobro, você não precisa se mover em linha reta e não sofre a penalidade na Defesa pela investida. Além disso, recebe +1d8 na rolagem de dano com seu primeiro ataque nessa ação. Para cada dois outros poderes de cavaleiro cerúleo que você possuir, esse dado adicional de dano aumenta em um passo (1d8 com 1–2 poderes, 1d10 com 3–4 poderes, 1d12 com 5 poderes).</p>\n<p><em>Pré-requisitos:</em> Carga de Cavalaria, um parceiro montaria.</p>",
+          "unidentified": ""
+        },
+        "source": "Revista Tormenta20 #6 (Duelo de Dragões), p. 16-17",
+        "ativacao": {
+          "execucao": "free",
+          "custo": 1,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "none",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "distincao",
+        "subtipo": "Cavaleiro Cerúleo",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [
+          "Cavaleiro Cerúleo"
+        ],
+        "rolltags": [
+          "CavaleiroCeruleo"
+        ],
+        "automationtags": [],
+        "chatGif": ""
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.015",
+        "coreVersion": "13.344",
+        "createdTime": 1795740000000,
+        "modifiedTime": 1795740000000,
+        "lastModifiedBy": "t20builder000000",
+        "duplicateSource": null,
+        "exportSource": null,
+        "compendiumSource": null
+      }
+    },
+    {
+      "_id": "z0dARKJhURQKNYPC",
+      "name": "Acrobacia Aérea",
+      "type": "poder",
+      "img": "modules/duelo-de-dragoes-t20/icons/cavaleiro-ceruleo.webp",
+      "effects": [
+        {
+          "_id": "748MaIq7A2FBe37P",
+          "name": "Acrobacia Aérea — Ignorar penalidade de armadura em Acrobacia",
+          "img": "modules/duelo-de-dragoes-t20/icons/cavaleiro-ceruleo.webp",
+          "type": "base",
+          "system": {},
+          "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.z0dARKJhURQKNYPC",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": false,
+              "durationScene": false,
+              "self": false,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": ""
+            }
+          },
+          "duration": {
+            "startTime": null,
+            "combat": null,
+            "seconds": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "changes": [
+            {
+              "key": "system.pericias.acro.pda",
+              "mode": 5,
+              "value": "false",
+              "priority": null
+            }
+          ],
+          "description": "",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_stats": {
+            "coreVersion": "13.344",
+            "systemId": null,
+            "systemVersion": null,
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "Ibuh5KVRK8ys0F9p",
+          "name": "Acrobacia Aérea — Armadura Pesada (+Defesa por poder da distinção)",
+          "img": "modules/duelo-de-dragoes-t20/icons/cavaleiro-ceruleo.webp",
+          "type": "base",
+          "system": {},
+          "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.z0dARKJhURQKNYPC",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": false,
+              "durationScene": false,
+              "self": false,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": ""
+            }
+          },
+          "duration": {
+            "startTime": null,
+            "combat": null,
+            "seconds": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "changes": [
+            {
+              "key": "system.attributes.defesa.bonus",
+              "mode": 2,
+              "value": "1 * @CavaleiroCeruleo",
+              "priority": null
+            }
+          ],
+          "description": "",
+          "transfer": true,
+          "statuses": [],
+          "sort": 10,
+          "_stats": {
+            "coreVersion": "13.344",
+            "systemId": null,
+            "systemVersion": null,
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "folder": "4FS4yFZnBA6DaXbF",
+      "sort": 300,
+      "flags": {
+        "duelo-de-dragoes-t20": {
+          "adv": 6
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Manobras impossíveis podem ser feitas quando guiadas pelas asas de um coração puro.</p>\n<p>Enquanto estiver em uma montaria voadora, você ignora a penalidade de armadura em Acrobacia e, se estiver de armadura pesada, recebe +1 na Defesa. Para cada outro poder de cavaleiro cerúleo que possuir, este bônus aumenta em +1 (total igual à sua quantidade de poderes da distinção). Você não pode usar esse poder se estiver sob efeito de uma condição de movimento.</p>\n<p><em>Pré-requisitos:</em> treinado em Acrobacia, Investida Cerúlea.</p>\n<p><em>Automação: ative os efeitos na aba Efeitos enquanto estiver em uma montaria voadora (e o segundo efeito se estiver de armadura pesada).</em></p>",
+          "unidentified": ""
+        },
+        "source": "Revista Tormenta20 #6 (Duelo de Dragões), p. 16-17",
+        "ativacao": {
+          "execucao": "passive",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "none",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "distincao",
+        "subtipo": "Cavaleiro Cerúleo",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [
+          "Cavaleiro Cerúleo"
+        ],
+        "rolltags": [
+          "CavaleiroCeruleo"
+        ],
+        "automationtags": [],
+        "chatGif": ""
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.015",
+        "coreVersion": "13.344",
+        "createdTime": 1795740000000,
+        "modifiedTime": 1795740000000,
+        "lastModifiedBy": "t20builder000000",
+        "duplicateSource": null,
+        "exportSource": null,
+        "compendiumSource": null
+      }
+    },
+    {
+      "_id": "WBdaAftxP0QY3zgR",
+      "name": "Criar o Firmamento",
+      "type": "poder",
+      "img": "modules/duelo-de-dragoes-t20/icons/cavaleiro-ceruleo.webp",
+      "effects": [
+        {
+          "_id": "d13hffB3E9DLPrwL",
+          "name": "Criar o Firmamento (+2 Acrobacia em montaria voadora)",
+          "img": "modules/duelo-de-dragoes-t20/icons/cavaleiro-ceruleo.webp",
+          "type": "base",
+          "system": {},
+          "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.WBdaAftxP0QY3zgR",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": false,
+              "attack": false,
+              "skill": true,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "Acrobacia",
+              "aumenta": false,
+              "custo": ""
+            }
+          },
+          "duration": {
+            "startTime": null,
+            "combat": null,
+            "seconds": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "changes": [
+            {
+              "key": "roll",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            }
+          ],
+          "description": "",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_stats": {
+            "coreVersion": "13.344",
+            "systemId": null,
+            "systemVersion": null,
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "gHPwgMUc8JvafzUX",
+          "name": "Criar o Firmamento (conta como Investida: +2 ataque)",
+          "img": "modules/duelo-de-dragoes-t20/icons/cavaleiro-ceruleo.webp",
+          "type": "base",
+          "system": {},
+          "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.WBdaAftxP0QY3zgR",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": false,
+              "attack": true,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": ""
+            }
+          },
+          "duration": {
+            "startTime": null,
+            "combat": null,
+            "seconds": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "changes": [
+            {
+              "key": "ataque",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            }
+          ],
+          "description": "",
+          "transfer": true,
+          "statuses": [],
+          "sort": 10,
+          "_stats": {
+            "coreVersion": "13.344",
+            "systemId": null,
+            "systemVersion": null,
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "folder": "4FS4yFZnBA6DaXbF",
+      "sort": 400,
+      "flags": {
+        "duelo-de-dragoes-t20": {
+          "adv": 6
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Para um cavaleiro cerúleo, o céu é tudo acima do chão.</p>\n<p>Quando faz um ataque corpo a corpo, você pode fazer um teste de Acrobacia (CD igual à Defesa do alvo, +5 para cada outra vez que tiver usado este poder neste turno); você recebe +2 neste teste se estiver em uma montaria voadora. Se passar, seu ataque conta como uma investida para todos os efeitos (mas você não precisa percorrer uma distância mínima). Se falhar, você perde 1 PM devido ao esforço.</p>\n<p><em>Pré-requisito:</em> Acrobacia Aérea.</p>",
+          "unidentified": ""
+        },
+        "source": "Revista Tormenta20 #6 (Duelo de Dragões), p. 16-17",
+        "ativacao": {
+          "execucao": "free",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "none",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "distincao",
+        "subtipo": "Cavaleiro Cerúleo",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [
+          "Cavaleiro Cerúleo"
+        ],
+        "rolltags": [
+          "CavaleiroCeruleo"
+        ],
+        "automationtags": [],
+        "chatGif": ""
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.015",
+        "coreVersion": "13.344",
+        "createdTime": 1795740000000,
+        "modifiedTime": 1795740000000,
+        "lastModifiedBy": "t20builder000000",
+        "duplicateSource": null,
+        "exportSource": null,
+        "compendiumSource": null
+      }
+    },
+    {
+      "_id": "cFrg4supGAmotDIk",
+      "name": "Nuvem de Aço",
+      "type": "poder",
+      "img": "modules/duelo-de-dragoes-t20/icons/cavaleiro-ceruleo.webp",
+      "effects": [
+        {
+          "_id": "g04dicci3n05DmpU",
+          "name": "Nuvem de Aço — Uso repetido na rodada (–5 por uso anterior)",
+          "img": "modules/duelo-de-dragoes-t20/icons/cavaleiro-ceruleo.webp",
+          "type": "base",
+          "system": {},
+          "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.cFrg4supGAmotDIk",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": ""
+            }
+          },
+          "duration": {
+            "startTime": null,
+            "combat": null,
+            "seconds": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "changes": [
+            {
+              "key": "roll",
+              "mode": 2,
+              "value": "-5",
+              "priority": null
+            }
+          ],
+          "description": "",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_stats": {
+            "coreVersion": "13.344",
+            "systemId": null,
+            "systemVersion": null,
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "folder": "4FS4yFZnBA6DaXbF",
+      "sort": 500,
+      "flags": {
+        "duelo-de-dragoes-t20": {
+          "adv": 6
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Um cavaleiro cerúleo é tão resistente quanto ágil. Seu golpe é rápido como um raio e seus passos são tão densos como as nuvens que se movem no céu à espera de uma tempestade.</p>\n<p>Enquanto estiver sobre uma montaria voadora, sempre que sofrer dano, você pode gastar 2 PM para fazer uma pirueta defensiva. Você faz um teste de Acrobacia, com uma penalidade –5 para cada outra vez que tiver usado este poder nesta rodada, e reduz o dano sofrido em um valor igual ao resultado deste teste. Além disso, se a regra de parceiros vulneráveis se aplicar à sua montaria (<em>Tormenta20</em>, p. 262), o dado rolado para determinar se ela é ferida ou morta aumenta em um passo.</p>\n<p><em>Pré-requisito:</em> Investida Cerúlea.</p>",
+          "unidentified": ""
+        },
+        "source": "Revista Tormenta20 #6 (Duelo de Dragões), p. 16-17",
+        "ativacao": {
+          "execucao": "reaction",
+          "custo": 2,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "none",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [
+          {
+            "name": "Pirueta Defensiva (Acrobacia — reduz dano)",
+            "key": "formula0",
+            "type": "formula",
+            "parts": [
+              [
+                "1d20 + @pericias.acro.value",
+                "",
+                ""
+              ]
+            ],
+            "adaptavel": "",
+            "versatil": ""
+          }
+        ],
+        "tipo": "distincao",
+        "subtipo": "Cavaleiro Cerúleo",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [
+          "Cavaleiro Cerúleo"
+        ],
+        "rolltags": [
+          "CavaleiroCeruleo"
+        ],
+        "automationtags": [],
+        "chatGif": ""
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.015",
+        "coreVersion": "13.344",
+        "createdTime": 1795740000000,
+        "modifiedTime": 1795740000000,
+        "lastModifiedBy": "t20builder000000",
+        "duplicateSource": null,
+        "exportSource": null,
+        "compendiumSource": null
+      }
+    },
+    {
+      "_id": "QVcWBBroC1mX7qiJ",
+      "name": "Proteger Sempre",
+      "type": "poder",
+      "img": "modules/duelo-de-dragoes-t20/icons/cavaleiro-ceruleo.webp",
+      "effects": [
+        {
+          "_id": "P6pCqXXJlyYFK8eb",
+          "name": "Proteger Sempre — Aliado Adjacente (+2 Defesa e Reflexos)",
+          "img": "modules/duelo-de-dragoes-t20/icons/cavaleiro-ceruleo.webp",
+          "type": "base",
+          "system": {},
+          "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.QVcWBBroC1mX7qiJ",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": false,
+              "durationScene": false,
+              "self": false,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": ""
+            }
+          },
+          "duration": {
+            "startTime": null,
+            "combat": null,
+            "seconds": null,
+            "rounds": 1,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": false,
+          "changes": [
+            {
+              "key": "system.attributes.defesa.bonus",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            },
+            {
+              "key": "system.pericias.refl.bonus",
+              "mode": 2,
+              "value": "2",
+              "priority": null
+            }
+          ],
+          "description": "",
+          "transfer": false,
+          "statuses": [],
+          "sort": 0,
+          "_stats": {
+            "coreVersion": "13.344",
+            "systemId": null,
+            "systemVersion": null,
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "a2R9kdYNS23H7WoC",
+          "name": "Proteger Sempre — Trocar de Lugar (RD e Resistências)",
+          "img": "modules/duelo-de-dragoes-t20/icons/cavaleiro-ceruleo.webp",
+          "type": "base",
+          "system": {},
+          "origin": "Compendium.duelo-de-dragoes-t20.duelo-de-dragoes-itens.Item.QVcWBBroC1mX7qiJ",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": false,
+              "durationScene": false,
+              "self": false,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": ""
+            }
+          },
+          "duration": {
+            "startTime": null,
+            "combat": null,
+            "seconds": null,
+            "rounds": 1,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "changes": [
+            {
+              "key": "system.tracos.resistencias.dano.bonus",
+              "mode": 2,
+              "value": "5 + 5 * @CavaleiroCeruleo2",
+              "priority": null
+            },
+            {
+              "key": "system.pericias.fort.bonus",
+              "mode": 2,
+              "value": "2 + 1 * @CavaleiroCeruleo2",
+              "priority": null
+            },
+            {
+              "key": "system.pericias.refl.bonus",
+              "mode": 2,
+              "value": "2 + 1 * @CavaleiroCeruleo2",
+              "priority": null
+            },
+            {
+              "key": "system.pericias.vont.bonus",
+              "mode": 2,
+              "value": "2 + 1 * @CavaleiroCeruleo2",
+              "priority": null
+            }
+          ],
+          "description": "",
+          "transfer": true,
+          "statuses": [],
+          "sort": 10,
+          "_stats": {
+            "coreVersion": "13.344",
+            "systemId": null,
+            "systemVersion": null,
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "folder": "4FS4yFZnBA6DaXbF",
+      "sort": 600,
+      "flags": {
+        "duelo-de-dragoes-t20": {
+          "adv": 6
+        }
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": {
+          "value": "<p>Sua presença impede os vis de alcançar os mais indefesos.</p>\n<p>Quando você encerra seu turno adjacente a um ou mais aliados, esses aliados recebem +2 na Defesa e em Reflexos. Se um desses aliados for alvo de um efeito, você pode gastar 2 PM para trocar de lugar com ele e se tornar o alvo. Se fizer isso, você recebe RD 5 e +2 nos testes de resistência contra o efeito. A RD aumenta em +5 e o bônus em resistência aumenta em +1 para cada dois outros poderes de cavaleiro cerúleo que você possuir (RD 5/+2 com 1–2 poderes, RD 10/+3 com 3–4 poderes, RD 15/+4 com 5 poderes). Você não pode usar esse poder se estiver sob efeito de uma condição de movimento.</p>\n<p><em>Pré-requisitos:</em> treinado em Reflexos, Investida Cerúlea.</p>",
+          "unidentified": ""
+        },
+        "source": "Revista Tormenta20 #6 (Duelo de Dragões), p. 16-17",
+        "ativacao": {
+          "execucao": "reaction",
+          "custo": 2,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 1,
+          "units": "round",
+          "special": ""
+        },
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "none",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "distincao",
+        "subtipo": "Cavaleiro Cerúleo",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [
+          "Cavaleiro Cerúleo"
+        ],
+        "rolltags": [
+          "CavaleiroCeruleo"
+        ],
+        "automationtags": [],
+        "chatGif": ""
+      },
+      "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.015",
+        "coreVersion": "13.344",
+        "createdTime": 1795740000000,
+        "modifiedTime": 1795740000000,
+        "lastModifiedBy": "t20builder000000",
+        "duplicateSource": null,
+        "exportSource": null,
+        "compendiumSource": null
+      }
+    }
+  ]
+}
