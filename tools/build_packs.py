@@ -1140,14 +1140,58 @@ def build_diarios_pack():
         {"type": "image", "name": "Aldeia Abandonada", "src": f"{MOD_PREFIX}/handouts/02_vila_abandonada.webp", "caption": "Vista da aldeia congelada"},
     ]))
 
-    journals_out.append(make_journal("handouts_ed03_cerise", "Ed. 03 — Carta da Cerise", 3, f_hand["_id"], [
+    journals_out.append(make_journal("handouts_ed03_cerise", "Ed. 03 — Carta da Cerise & Terra dos Pequenos", 3, f_hand["_id"], [
         {"type": "image", "name": "Carta da Cerise", "src": f"{MOD_PREFIX}/handouts/03_carta_cerise.webp", "caption": "Carta deixada por Cerise, Acólita de Kallyadranoch"},
+        {"type": "image", "name": "Terra dos Pequenos", "src": f"{MOD_PREFIX}/handouts/03_terra_pequenos.webp", "caption": "Ilustração oficial da Terra dos Pequenos (RT20 #03)"},
+    ]))
+
+    journals_out.append(make_journal("handouts_ed04_aparelho", "Ed. 04 — Aparelho de Mana", 4, f_hand["_id"], [
+        {"type": "image", "name": "Aparelho de Mana", "src": f"{MOD_PREFIX}/handouts/04_aparelho_mana.webp", "caption": "Artefato/dispositivo mágico encontrado em Resposta Fria (RT20 #04)"},
+    ]))
+
+    journals_out.append(make_journal("handouts_ed05_villent", "Ed. 05 — Vista de Villent & Garganta do Troll", 5, f_hand["_id"], [
+        {"type": "image", "name": "Vista de Villent", "src": f"{MOD_PREFIX}/handouts/05_vista_villent.webp", "caption": "A Cidade-Muralha de Villent (RT20 #05)"},
+        {"type": "image", "name": "Garganta do Troll", "src": f"{MOD_PREFIX}/handouts/05_garganta_troll.webp", "caption": "A passagem montanhosa da Garganta do Troll (RT20 #05)"},
+    ]))
+
+    journals_out.append(make_journal("handouts_ed06_ceruleos", "Ed. 06 — Brasão Cerúleo & Castelo Monteclaro", 6, f_hand["_id"], [
+        {"type": "image", "name": "Brasão dos Cavaleiros Cerúleos", "src": f"{MOD_PREFIX}/handouts/06_brasao_ceruleos.webp", "caption": "Brasão oficial da Ordem dos Cavaleiros Cerúleos (RT20 #06)"},
+        {"type": "image", "name": "Castelo Monteclaro", "src": f"{MOD_PREFIX}/handouts/06_castelo_monteclaro.webp", "caption": "Castelo dos Cavaleiros Celestes (RT20 #06)"},
+    ]))
+
+    journals_out.append(make_journal("handouts_ed07_covil", "Ed. 07 — Covil dos Cultistas & Estatueta", 7, f_hand["_id"], [
+        {"type": "image", "name": "Entrada do Covil", "src": f"{MOD_PREFIX}/handouts/07_covil_arte.webp", "caption": "O covil de Uriel D'ohr Vousharr (RT20 #07)"},
+        {"type": "image", "name": "A Estatueta (Pentalépide)", "src": f"{MOD_PREFIX}/handouts/07_estatueta.webp", "caption": "Primeira visão do Pentalépide de Kryzzaorin (RT20 #07)"},
+    ]))
+
+    journals_out.append(make_journal("handouts_ed08_pentalepide", "Ed. 08 — O Pentalépide de Kryzzaorin", 8, f_hand["_id"], [
+        {"type": "image", "name": "Pentalépide de Kryzzaorin", "src": f"{MOD_PREFIX}/handouts/08_pentalepide.webp", "caption": "Ilustração oficial do artefato Pentalépide de Kryzzaorin (RT20 #08)"},
+    ]))
+
+    journals_out.append(make_journal("handouts_ed10_barao", "Ed. 10 — Carta para o Barão", 10, f_hand["_id"], [
+        {"type": "image", "name": "Carta para o Barão", "src": f"{MOD_PREFIX}/handouts/10_carta_barao.webp", "caption": "Carta encontrada no Castelo Escarlate em Tyros (RT20 #10)"},
+    ]))
+
+    journals_out.append(make_journal("handouts_ed11_katar", "Ed. 11 — Katar da Bruma", 11, f_hand["_id"], [
+        {"type": "image", "name": "Katar", "src": f"{MOD_PREFIX}/handouts/11_katar.webp", "caption": "A arma favorita dos rebeldes da Bruma em Thenarallan (RT20 #11)"},
     ]))
 
     journals_out.append(make_journal("handouts_ed15_edauros", "Ed. 15 — Correspondências de Edauros (6 Cartas)", 15, f_hand["_id"], [
         {"type": "image", "name": f"Correspondência de Edauros #{i}", "src": f"{MOD_PREFIX}/handouts/15_carta_edauros_{i}.webp",
          "caption": f"Carta {i} de 6 encontrada no Forte Curanthor (RT20 #15)"}
         for i in range(1, 7)
+    ]))
+
+    journals_out.append(make_journal("handouts_ed16_tributo", "Ed. 16 — Dia do Tributo em Ghallystrix", 16, f_hand["_id"], [
+        {"type": "image", "name": "Dia do Tributo", "src": f"{MOD_PREFIX}/handouts/16_dia_tributo.webp", "caption": "A grandiosa cerimônia diante de Sckhar (RT20 #16)"},
+    ]))
+
+    journals_out.append(make_journal("handouts_ed18_montanha", "Ed. 18 — Montanha da Tempestade", 18, f_hand["_id"], [
+        {"type": "image", "name": "Montanha da Tempestade", "src": f"{MOD_PREFIX}/handouts/18_montanha_tempestade.webp", "caption": "O domínio tempestuoso de Hydora (RT20 #18)"},
+    ]))
+
+    journals_out.append(make_journal("handouts_ed19_caverna", "Ed. 19 — Cena da Caverna", 19, f_hand["_id"], [
+        {"type": "image", "name": "Cena da Caverna", "src": f"{MOD_PREFIX}/handouts/19_cena_caverna.webp", "caption": "Handout oficial da Edição #19"},
     ]))
 
     journals_out.append(make_journal("handouts_ed20_hexalepide", "Ed. 20 — O Hexalépide Draco-Real", 20, f_hand["_id"], [

@@ -2,7 +2,7 @@
   "id": "duelo-de-dragoes-t20",
   "title": "Revista Tormenta20: Duelo de Dragões (T20)",
   "description": "Adaptação completa para Foundry VTT (v13 e v14) da campanha Duelo de Dragões (Revista Tormenta20 #01 a #20) para Tormenta20. Inclui todas as 20 Aventuras prontas para importação com 1 clique (Importar Aventura), todas as ameaças, NPCs, os 6 Dragões-Reis, Edauros, todos os 15 Perigos Complexos, tokens locais (.webp) com as molduras oficiais do Tormenta20 por tamanho, todos os itens, armas, artefatos, pratos culinários, venenos, melhorias, materiais especiais e poderes, além de mapas táticos (incluindo cenas com paredes e luzes), diários e handouts locais.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "compatibility": {
     "minimum": "13",
     "verified": "13",
