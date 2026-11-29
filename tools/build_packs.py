@@ -875,11 +875,15 @@ def build_itens_pack():
     kv = []
     items_out = []
 
+    rt06 = json.load(open(os.path.join(REPO, "tools", "data_rt20_06.json"), encoding="utf-8"))
+
     cats = [
         ("armas",      "Armas Exclusivas",                         "#9c2b2b"),
         ("equip",      "Equipamentos, Acessórios e Artefatos",     "#8a5b1e"),
         ("consumiveis","Culinária, Alquímicos, Catalisadores e Venenos", "#2d6e4e"),
         ("poderes",    "Materiais Especiais, Melhorias, Poderes e Parceiros", "#394f8a"),
+        ("naidora",    "Raça — Naidora (Edição #06)",              "#1e6b8a"),
+        ("ceruleo",    "Distinção — Cavaleiro Cerúleo (Edição #06)", "#244c8f"),
     ]
     fids = {}
     for idx, (ck, cname, col) in enumerate(cats):
@@ -887,8 +891,23 @@ def build_itens_pack():
         fids[ck] = fd["_id"]
         kv.append((f"!folders!{fd['_id']}", json.dumps(fd, ensure_ascii=False)))
 
-    # Armas
+    def push_item_kv(doc):
+        items_out.append(doc)
+        ldb_doc = copy.deepcopy(doc)
+        effs = ldb_doc.get("effects", [])
+        ldb_doc["effects"] = [e["_id"] for e in effs]
+        kv.append((f"!items!{ldb_doc['_id']}", json.dumps(ldb_doc, ensure_ascii=False)))
+        for ef in effs:
+            kv.append((f"!items.effects!{ldb_doc['_id']}.{ef['_id']}", json.dumps(ef, ensure_ascii=False)))
+
+    # Armas (Espada Enigma substituída pela versão completa automatizada da RT20 #06)
     for idx, sp in enumerate(ARMAS):
+        if sp["name"] == "Espada Enigma":
+            doc = copy.deepcopy(rt06["espada_enigma"])
+            doc["folder"] = fids["armas"]
+            doc["sort"] = (idx + 1) * 100000
+            push_item_kv(doc)
+            continue
         iid = det_id("ddd:item:arma:" + sp["name"])
         icon = f"{MOD_PREFIX}/icons/{sp['icon']}.webp"
         atk_b = sp.get("ataque_bonus", 0)
@@ -914,11 +933,16 @@ def build_itens_pack():
             },
             "_stats": {"systemId": "tormenta20", "systemVersion": "1.5.025", "coreVersion": "13.341"},
         }
-        items_out.append(doc)
-        kv.append((f"!items!{iid}", json.dumps(doc, ensure_ascii=False)))
+        push_item_kv(doc)
 
-    # Equipamentos & Artefatos
+    # Equipamentos & Artefatos (Cetro do Poder Usurpado substituído pela versão completa automatizada)
     for idx, sp in enumerate(EQUIPAMENTOS + ARTEFATOS):
+        if sp["name"] == "Cetro do Poder Usurpado":
+            doc = copy.deepcopy(rt06["cetro_usurpado"])
+            doc["folder"] = fids["equip"]
+            doc["sort"] = (idx + 1) * 100000
+            push_item_kv(doc)
+            continue
         iid = det_id("ddd:item:equip:" + sp["name"])
         icon = f"{MOD_PREFIX}/icons/{sp['icon']}.webp"
         effs = [make_effect(iid, ei, e, icon) for ei, e in enumerate(sp.get("effects", []))]
@@ -936,8 +960,7 @@ def build_itens_pack():
             },
             "_stats": {"systemId": "tormenta20", "systemVersion": "1.5.025", "coreVersion": "13.341"},
         }
-        items_out.append(doc)
-        kv.append((f"!items!{iid}", json.dumps(doc, ensure_ascii=False)))
+        push_item_kv(doc)
 
     # Consumíveis
     for idx, sp in enumerate(CONSUMIVEIS):
@@ -958,8 +981,7 @@ def build_itens_pack():
             },
             "_stats": {"systemId": "tormenta20", "systemVersion": "1.5.025", "coreVersion": "13.341"},
         }
-        items_out.append(doc)
-        kv.append((f"!items!{iid}", json.dumps(doc, ensure_ascii=False)))
+        push_item_kv(doc)
 
     # Poderes, Materiais, Melhorias, Parceiros
     for idx, sp in enumerate(PODERES_E_REGRAS):
@@ -982,8 +1004,21 @@ def build_itens_pack():
             },
             "_stats": {"systemId": "tormenta20", "systemVersion": "1.5.025", "coreVersion": "13.341"},
         }
-        items_out.append(doc)
-        kv.append((f"!items!{iid}", json.dumps(doc, ensure_ascii=False)))
+        push_item_kv(doc)
+
+    # Raça — Naidora (RT20 #06, p. 15–16)
+    for idx, raw in enumerate(rt06["naidora"]):
+        doc = copy.deepcopy(raw)
+        doc["folder"] = fids["naidora"]
+        doc["sort"] = (idx + 1) * 100000
+        push_item_kv(doc)
+
+    # Distinção — Cavaleiro Cerúleo (RT20 #06, p. 16–17)
+    for idx, raw in enumerate(rt06["cavaleiro_ceruleo"]):
+        doc = copy.deepcopy(raw)
+        doc["folder"] = fids["ceruleo"]
+        doc["sort"] = (idx + 1) * 100000
+        push_item_kv(doc)
 
     write_leveldb_pack(os.path.join(REPO, "packs", "itens"), kv)
     return items_out
